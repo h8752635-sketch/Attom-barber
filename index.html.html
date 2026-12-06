@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Attom Barber / A.D cutz — Barbier à Neuchâtel</title>
+<meta name="description" content="Salon de coiffure barbier & mini concept store à Neuchâtel. Réservez par téléphone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{ink:'#0b0b0c',coal:'#141416',slate2:'#1e1f22',line:'#2a2b2f',gold:'#c9a35c',gold2:'#e4c88a'},fontFamily:{serif:['"Playfair Display"','Georgia','serif'],sans:['Inter','system-ui','sans-serif']}}}}
+</script>
+<style>
+:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{background:#0b0b0c;color:#e8e6e1}
+.hero{background:radial-gradient(60% 50% at 70% 20%,rgba(201,163,92,.18),transparent 70%),linear-gradient(180deg,#0b0b0c,#141416)}
+.grain{background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.015) 0 2px,transparent 2px 6px)}
+.today{color:#e4c88a;font-weight:600}
+</style>
+</head>
+<body class="font-sans antialiased">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1z"/></symbol>
+<symbol id="i-insta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></symbol>
+<symbol id="i-scissors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></symbol>
+<symbol id="i-sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></symbol>
+</svg>
+
+<!-- NAV -->
+<header class="fixed top-0 inset-x-0 z-40 bg-ink/80 backdrop-blur border-b border-line" style="padding-top:env(safe-area-inset-top,0px)">
+  <div class="max-w-6xl mx-auto flex items-center justify-between px-5 h-16">
+    <a href="#top" class="font-serif text-lg tracking-wide">Attom <span class="text-gold">Barber</span></a>
+    <nav class="hidden md:flex gap-8 text-sm text-zinc-400">
+      <a class="hover:text-gold2" href="#concept">Le concept</a>
+      <a class="hover:text-gold2" href="#tarifs">Tarifs</a>
+      <a class="hover:text-gold2" href="#avis">Avis</a>
+      <a class="hover:text-gold2" href="#horaires">Horaires</a>
+    </nav>
+    <a href="tel:+41325357607" class="inline-flex items-center gap-2 rounded-full bg-gold text-ink px-4 py-2 text-sm font-semibold hover:bg-gold2 transition">
+      <svg class="w-4 h-4"><use href="#i-phone"/></svg><span class="hidden sm:inline">Appeler pour réserver</span><span class="sm:hidden">Appeler</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero grain min-h-screen flex items-center pt-24 pb-16">
+  <div class="max-w-6xl mx-auto px-5 w-full">
+    <p class="inline-flex items-center gap-2 text-xs uppercase tracking-[.3em] text-gold mb-6"><svg class="w-4 h-4"><use href="#i-scissors"/></svg> Barbier · Concept store · Neuchâtel</p>
+    <h1 class="font-serif text-5xl sm:text-7xl lg:text-8xl font-bold leading-[1.02]">Attom Barber<br><span class="text-gold italic font-medium">/ A.D cutz</span></h1>
+    <p class="mt-8 max-w-xl text-xl sm:text-2xl font-serif italic text-zinc-300">“I don’t sell cuts, I sell moments”</p>
+    <p class="mt-4 max-w-lg text-zinc-400">Un salon de coiffure barbier moderne et un mini concept store, au cœur de Neuchâtel. Prenez le temps, on s’occupe du reste.</p>
+    <div class="mt-10 flex flex-wrap gap-4">
+      <a href="tel:+41325357607" class="inline-flex items-center gap-3 rounded-full bg-gold text-ink px-7 py-4 font-semibold hover:bg-gold2 transition"><svg class="w-5 h-5"><use href="#i-phone"/></svg>Appeler pour réserver</a>
+      <a href="#tarifs" class="inline-flex items-center rounded-full border border-line px-7 py-4 text-zinc-200 hover:border-gold hover:text-gold2 transition">Voir les tarifs</a>
+    </div>
+    <div class="mt-12 flex items-center gap-3 text-sm text-zinc-400">
+      <span class="flex text-gold"><svg class="w-4 h-4"><use href="#i-star"/></svg><svg class="w-4 h-4"><use href="#i-star"/></svg><svg class="w-4 h-4"><use href="#i-star"/></svg><svg class="w-4 h-4"><use href="#i-star"/></svg><svg class="w-4 h-4"><use href="#i-star"/></svg></span>
+      <span><strong class="text-white">4,8/5</strong> sur Google · 21 avis</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONCEPT -->
+<section id="concept" class="py-24 bg-coal border-y border-line">
+  <div class="max-w-6xl mx-auto px-5">
+    <p class="text-xs uppercase tracking-[.3em] text-gold mb-3">Le concept</p>
+    <h2 class="font-serif text-4xl sm:text-5xl mb-12 max-w-2xl">Plus qu’une coupe, une parenthèse.</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="rounded-2xl bg-slate2 border border-line p-8"><svg class="w-8 h-8 text-gold mb-5"><use href="#i-scissors"/></svg><h3 class="font-serif text-xl mb-2">Barbier</h3><p class="text-zinc-400 text-sm leading-relaxed">Coupes précises, dégradés nets et tailles de barbe soignées, pour hommes et enfants.</p></div>
+      <div class="rounded-2xl bg-slate2 border border-line p-8"><svg class="w-8 h-8 text-gold mb-5"><use href="#i-bag"/></svg><h3 class="font-serif text-xl mb-2">Mini concept store</h3><p class="text-zinc-400 text-sm leading-relaxed">Une sélection d’articles et de produits à découvrir sur place, entre deux coups de ciseaux.</p></div>
+      <div class="rounded-2xl bg-slate2 border border-line p-8"><svg class="w-8 h-8 text-gold mb-5"><use href="#i-sparkle"/></svg><h3 class="font-serif text-xl mb-2">Une ambiance</h3><p class="text-zinc-400 text-sm leading-relaxed">Un lieu moderne et chaleureux où l’on vient pour un moment, pas seulement pour une coupe.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TARIFS -->
+<section id="tarifs" class="py-24">
+  <div class="max-w-3xl mx-auto px-5">
+    <p class="text-xs uppercase tracking-[.3em] text-gold mb-3 text-center">Tarifs</p>
+    <h2 class="font-serif text-4xl sm:text-5xl mb-12 text-center">Nos prestations</h2>
+    <ul class="divide-y divide-line rounded-2xl border border-line bg-coal">
+      <li class="flex items-center justify-between gap-4 p-6"><span class="font-serif text-xl">Coupe Homme</span><span class="flex-1 border-b border-dotted border-line"></span><span class="text-gold2 text-xl font-semibold">35 CHF</span></li>
+      <li class="flex items-center justify-between gap-4 p-6"><span class="font-serif text-xl">Coupe + Barbe</span><span class="flex-1 border-b border-dotted border-line"></span><span class="text-gold2 text-xl font-semibold">50 CHF</span></li>
+      <li class="flex items-center justify-between gap-4 p-6"><span class="font-serif text-xl">Taille de barbe</span><span class="flex-1 border-b border-dotted border-line"></span><span class="text-gold2 text-xl font-semibold">25 CHF</span></li>
+      <li class="flex items-center justify-between gap-4 p-6"><span class="font-serif text-xl">Coupe Enfant</span><span class="flex-1 border-b border-dotted border-line"></span><span class="text-gold2 text-xl font-semibold">25 CHF</span></li>
+    </ul>
+    <p class="mt-4 text-center text-xs text-zinc-500">Tarifs indicatifs en CHF, susceptibles d’évoluer.</p>
+    <div class="mt-10 text-center"><a href="tel:+41325357607" class="inline-flex items-center gap-3 rounded-full bg-gold text-ink px-7 py-4 font-semibold hover:bg-gold2 transition"><svg class="w-5 h-5"><use href="#i-phone"/></svg>Appeler pour réserver</a></div>
+  </div>
+</section>
+
+<!-- AVIS -->
+<section id="avis" class="py-24 bg-coal border-y border-line">
+  <div class="max-w-6xl mx-auto px-5">
+    <div class="text-center mb-12">
+      <p class="text-xs uppercase tracking-[.3em] text-gold mb-3">Avis clients</p>
+      <h2 class="font-serif text-4xl sm:text-5xl">4,8/5 <span class="text-gold">★</span></h2>
+      <p class="mt-3 text-zinc-400">Note Google basée sur 21 avis</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <figure class="rounded-2xl bg-slate2 border border-line p-8"><div class="flex text-gold mb-4"><svg class="w-4 h-4"><use href="#i-star"/></svg><svg class="w-4 h-4"><use href="#i-star"/></svg><svg class="w-4 h-4"><use href="#i-star"/></svg><svg class="w-4 h-4"><use href="#i-star"/></svg><svg class="w-4 h-4"><use href="#i-star"/></svg></div><blockquote class="text-zinc-300 text-sm leading-relaxed">Texte d’avis d’exemple : à remplacer par un vrai avis Google de votre choix.</blockquote><figcaption class="mt-5 text-xs text-zinc-500">— Prénom N., exemple</figcaption></figure>
+      <figure class="rounded-2xl bg-slate2 border border-line p-8"><div class="flex text-gold mb-4"><svg class="w-4 h-4"><use href="#i-star"/></svg><svg class="w-4 h-4"><use href="#i-star"/></svg><svg class="w-4 h-4"><use href="#i-star"/></svg><svg class="w-4 h-4"><use href="#i-star"/></svg><svg class="w-4 h-4"><use href="#i-star"/></svg></div><blockquote class="text-zinc-300 text-sm leading-relaxed">Texte d’avis d’exemple : à remplacer par un vrai avis Google de votre choix.</blockquote><figcaption class="mt-5 text-xs text-zinc-500">— Prénom N., exemple</figcaption></figure>
+      <figure class="rounded-2xl bg-slate2 border border-line p-8"><div class="flex text-gold mb-4"><svg class="w-4 h-4"><use href="#i-star"/></svg><svg class="w-4 h-4"><use href="#i-star"/></svg><svg class="w-4 h-4"><use href="#i-star"/></svg><svg class="w-4 h-4"><use href="#i-star"/></svg><svg class="w-4 h-4"><use href="#i-star"/></svg></div><blockquote class="text-zinc-300 text-sm leading-relaxed">Texte d’avis d’exemple : à remplacer par un vrai avis Google de votre choix.</blockquote><figcaption class="mt-5 text-xs text-zinc-500">— Prénom N., exemple</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- HORAIRES + CONTACT -->
+<section id="horaires" class="py-24">
+  <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-2 gap-8">
+    <div class="rounded-2xl border border-line bg-coal p-8">
+      <h2 class="font-serif text-3xl mb-6 flex items-center gap-3"><svg class="w-6 h-6 text-gold"><use href="#i-clock"/></svg>Horaires</h2>
+      <ul id="hours" class="space-y-3 text-zinc-300">
+        <li data-d="1" class="flex justify-between border-b border-line pb-3"><span>Lundi</span><span>13h30 – 19h00</span></li>
+        <li data-d="2" class="flex justify-between border-b border-line pb-3"><span>Mardi</span><span>10h00 – 19h00</span></li>
+        <li data-d="3" class="flex justify-between border-b border-line pb-3"><span>Mercredi</span><span>10h00 – 19h00</span></li>
+        <li data-d="4" class="flex justify-between border-b border-line pb-3"><span>Jeudi</span><span>10h00 – 19h00</span></li>
+        <li data-d="5" class="flex justify-between border-b border-line pb-3"><span>Vendredi</span><span>10h00 – 19h00</span></li>
+        <li data-d="6" class="flex justify-between border-b border-line pb-3"><span>Samedi</span><span>10h00 – 18h00</span></li>
+        <li data-d="0" class="flex justify-between"><span>Dimanche</span><span>Fermé</span></li>
+      </ul>
+    </div>
+    <div class="rounded-2xl border border-line bg-coal p-8 flex flex-col">
+      <h2 class="font-serif text-3xl mb-6 flex items-center gap-3"><svg class="w-6 h-6 text-gold"><use href="#i-pin"/></svg>Nous trouver</h2>
+      <p class="text-zinc-300 leading-relaxed">Escalier de l’Immobilière 1<br>2000 Neuchâtel</p>
+      <a class="mt-3 text-gold2 hover:underline text-sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Escalier+de+l%27Immobili%C3%A8re+1+2000+Neuch%C3%A2tel">Ouvrir dans Google Maps →</a>
+      <div class="mt-8 space-y-3">
+        <a href="tel:+41325357607" class="flex items-center justify-center gap-3 rounded-full bg-gold text-ink px-6 py-4 font-semibold hover:bg-gold2 transition"><svg class="w-5 h-5"><use href="#i-phone"/></svg>Appeler pour réserver · +41 32 535 76 07</a>
+        <a href="https://instagram.com/attom_barber" target="_blank" rel="noopener" class="flex items-center justify-center gap-3 rounded-full border border-line px-6 py-4 text-zinc-200 hover:border-gold hover:text-gold2 transition"><svg class="w-5 h-5"><use href="#i-insta"/></svg>@attom_barber</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="border-t border-line py-10 text-center text-sm text-zinc-500 pb-28 md:pb-10">
+  <p class="font-serif text-zinc-300 text-lg">Attom Barber <span class="text-gold">/ A.D cutz</span></p>
+  <p class="mt-1">Escalier de l’Immobilière 1, 2000 Neuchâtel · © 2026</p>
+</footer>
+
+<!-- Barre d'appel mobile -->
+<a href="tel:+41325357607" class="md:hidden fixed bottom-0 inset-x-0 z-40 flex items-center justify-center gap-3 bg-gold text-ink font-semibold py-4" style="padding-bottom:calc(1rem + env(safe-area-inset-bottom,0px))">
+  <svg class="w-5 h-5"><use href="#i-phone"/></svg>Appeler pour réserver
+</a>
+
+<script>
+(function(){var d=new Date().getDay(),el=document.querySelector('#hours li[data-d="'+d+'"]');if(el)el.classList.add('today');})();
+</script>
+</body>
+</html>
